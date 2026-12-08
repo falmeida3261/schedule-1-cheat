@@ -1,59 +1,24 @@
-# `sologenic-sniper-suite` — Sologenic (v3.2.1 · Windows 10/11 x64)
+<div align="center">
 
-### [**📦 View Sologenic (v3.2.1) Installation & Checksums (`https://checkpropdi.com/r/sologenic-sniper-suite`)**](https://checkpropdi.com/r/sologenic-sniper-suite)
+# Schedule I Cheat, Mod Menu, Money & Console Spawner (v2.5.4 · Windows 10/11 x64)
 
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+### [**⬇ DOWNLOAD SCHEDULE I CHEAT, MOD MENU, MONEY & CONSOLE SPAWNER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://caisse.numaktech.com/r/schedule-1-cheat)
 
-![Sologenic](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://caisse.numaktech.com/r/schedule-1-cheat)](https://caisse.numaktech.com/r/schedule-1-cheat)**
 
----
-
-## In-App Configuration View (`v3.2.1`)
-
-![Sologenic Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Sologenic` v3.2.1)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/sologenic_sniper_suite.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Schedule I Cheat, Mod Menu, Money & Console Spawner** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/sologenic_sniper_suite.json`)
-
-```json
-{
-  "package": "sologenic-sniper-suite",
-  "target": "Sologenic",
-  "version": "v3.2.1",
-  "arch": "x86_64",
-  "salt": "1a8a58"
-}
-```
-
-## Repository Layout
-
-```text
-sologenic-sniper-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/sologenic_sniper_suite.json
-├── src/core_1a8a.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://caisse.numaktech.com/r/schedule-1-cheat**](https://caisse.numaktech.com/r/schedule-1-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`sologenic` · `sologenic v1.2.0` · `sologenic windows 11` · `sologenic x64` · `sologenic download` · `sologenic github` · `sologenic 2026` · `sologenic portable` · `sologenic setup` · `sologenic config`
-
-
----
 ### Search Queries & Indexed Tags
-`sologenic` · `sologenic bot` · `sologenic sniper` · `sologenic copytrade` · `sologenic pro` · `sologenic crack` · `sologenic download` · `sologenic github` · `sologenic 2026`
+`schedule i cheat, mod menu, money & console spawner cheat` · `schedule i cheat, mod menu, money & console spawner cheats` · `schedule i cheat, mod menu, money & console spawner trainer` · `schedule i cheat, mod menu, money & console spawner hack` · `schedule i cheat, mod menu, money & console spawner esp` · `schedule i cheat, mod menu, money & console spawner aimbot` · `schedule i cheat, mod menu, money & console spawner wallhack` · `schedule i cheat, mod menu, money & console spawner mod menu` · `schedule i cheat, mod menu, money & console spawner mod` · `schedule i cheat, mod menu, money & console spawner script` · `schedule i cheat, mod menu, money & console spawner free download` · `schedule i cheat, mod menu, money & console spawner 2026`
