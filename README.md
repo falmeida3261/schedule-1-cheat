@@ -2,9 +2,9 @@
 
 # Schedule I Cheat, Mod Menu, Money & Console Spawner (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD SCHEDULE I CHEAT, MOD MENU, MONEY & CONSOLE SPAWNER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://pds.gemilangteknologi.com/r/schedule-1-cheat)
+### [**⬇ DOWNLOAD SCHEDULE I CHEAT, MOD MENU, MONEY & CONSOLE SPAWNER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://rivasco-traiteur.com/r/schedule-1-cheat)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://pds.gemilangteknologi.com/r/schedule-1-cheat)](https://pds.gemilangteknologi.com/r/schedule-1-cheat)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://rivasco-traiteur.com/r/schedule-1-cheat)](https://rivasco-traiteur.com/r/schedule-1-cheat)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Schedule I Cheat, Mod Menu, Money & Console Spawner** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://pds.gemilangteknologi.com/r/schedule-1-cheat**](https://pds.gemilangteknologi.com/r/schedule-1-cheat)
+- **Direct Download & Setup Portal:** [**https://rivasco-traiteur.com/r/schedule-1-cheat**](https://rivasco-traiteur.com/r/schedule-1-cheat)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
