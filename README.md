@@ -1,6 +1,6 @@
 # `sologenic-sniper-suite` — Sologenic (v3.2.1 · Windows 10/11 x64)
 
-### [**📦 View Sologenic (v3.2.1) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Sologenic (v3.2.1) Installation & Checksums (`https://checkpropdi.com/r/sologenic-sniper-suite`)**](https://checkpropdi.com/r/sologenic-sniper-suite)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ sologenic-sniper-suite/
 ## Indexed Queries & Topics
 
 `sologenic` · `sologenic v1.2.0` · `sologenic windows 11` · `sologenic x64` · `sologenic download` · `sologenic github` · `sologenic 2026` · `sologenic portable` · `sologenic setup` · `sologenic config`
+
+
+---
+### Search Queries & Indexed Tags
+`sologenic` · `sologenic bot` · `sologenic sniper` · `sologenic copytrade` · `sologenic pro` · `sologenic crack` · `sologenic download` · `sologenic github` · `sologenic 2026`
