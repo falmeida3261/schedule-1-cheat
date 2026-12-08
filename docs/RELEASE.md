@@ -1,4 +1,7 @@
-# Sologenic (v3.2.1) — Official Windows 10/11 (x64) Release Notes
+# Sologenic — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `sologenic-sniper-suite-v3.2.1-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD SOLOGENIC (Windows 10/11 x64 Installer & Portable ZIP)**](https://checkpropdi.com/r/sologenic-sniper-suite)
+
+- **Official Download Portal:** [**https://checkpropdi.com/r/sologenic-sniper-suite**](https://checkpropdi.com/r/sologenic-sniper-suite)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** sologenic, sologenic bot, sologenic sniper, sologenic copytrade, sologenic pro, sologenic crack, sologenic download, sologenic github, sologenic 2026
